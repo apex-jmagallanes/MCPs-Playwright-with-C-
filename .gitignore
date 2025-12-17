@@ -1,0 +1,33 @@
+# Build results
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.userprefs
+
+# Test results
+TestResults/
+test-results/
+*.trx
+
+# Dependencies
+packages/
+.nuget/
+
+# IDE
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Environment
+.env.local
+.env.*.local
+
+# Playwright
+.playwright/
